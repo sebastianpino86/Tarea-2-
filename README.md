@@ -48,5 +48,24 @@ Mostrar: Despliega todos los títulos guardados en la Watchlist.
 
 EJEMPLO DE USO 
 
+1. El usuario selecciona la opción 1 para cargar el archivo de datos. El programa procesa el CSV y confirma que las estructuras se han inicializado correctamente.
+
+2. El usuario selecciona la opción 2 para buscar por ID e ingresa tt0111161. El programa responde mostrando la ficha de The Shawshank Redemption.
+
+3. El usuario selecciona la opción 3 para buscar por género e ingresa Action. El programa responde desplegando una lista de todas las películas de acción disponibles.
+
+4. El usuario selecciona la opción 4 para buscar por director e ingresa Christopher Nolan. El programa responde listando sus películas, como Inception e Interstellar.
+
+5. El usuario selecciona la opción 5 para buscar por década e ingresa el año 1985. El programa responde calculando la década de 1980 y mostrando los estrenos de ese periodo.
+
+6. El usuario selecciona la opción 6 para realizar una búsqueda avanzada. Ingresa el género Sci-Fi y el año 2014. El programa responde filtrando las películas de ciencia ficción estrenadas en la década de 2010.
+
+7. El usuario selecciona la opción 7 para gestionar su Watchlist y elige la sub-opción 1 para agregar una película. Ingresa el ID tt0137523 (Fight Club). El programa confirma que ha sido añadida.
+
+8. El usuario selecciona nuevamente la opción 7 y elige la sub-opción 3 para mostrar su lista. El programa responde listando todos los títulos guardados por el usuario hasta el momento.
+
+9. El usuario selecciona la opción 7 y elige la sub-opción 2 para eliminar una película. Ingresa el ID tt0137523 y el programa confirma que la película ha sido removida de la Watchlist.
+
+10. El usuario selecciona la opción 8 para salir del programa. El programa responde con un mensaje de despedida y finaliza la ejecución.
 
 
