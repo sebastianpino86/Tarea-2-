@@ -1,7 +1,7 @@
 SISTEMA DE GESTION Y BUSQUEDA DE PELICULAS 
 
 
-Descripcion
+DESCRIPCION
 
 
 Este sistema fue creado con la intencion de ayudar a las personas a buscar y filtrar peliculas. Los
@@ -9,12 +9,39 @@ usuarios pueden buscar peliculas por su Id, recopilar peliculas por sus generos,
 por su directores, entre otros. Este programa esta diseñado de manera que las busquedas son sumamente rapidas, diminuyendo tanto tiempos de espera como uso de recursos. 
 
 
-Como compilar y Ejecutar
+COMO COMPILAR Y EJECUTAR 
 
 
 Este sistema fue desarrollado en el lenguaje de C y puede ejecutarse usando Visual studio code mientras cuente con la extension de C/C++. Para comenzar a trabajar con el se deben seguir los siguientes pasos :
 
 Tener instalado Visual Studio Code, contar con la extension de C/C++ de Microsoft y tener instalado un compilar de C como Gcc por ejemplo. 
+
+Una vez descarado el programa, se debe primero compilar el codigo con el siguiente comando en el terminal : gcc tarea2.c tdas/*.c -o tarea2 -Wno-unused-result, una vez ya compilado se puede ejecutar el programa con el siguiente comando : ./tarea2. 
+
+
+FUNCIONALIDADES 
+
+Este programa cuenta con 7 funcionalidades principales : 
+
+1. Cargar Peliculas : El sistema lee el archivo Top1500.csv y almacena los datos en múltiples estructura como lo serian un mapa de IDs, para acceder rapidamente a cada pelicula, mapa de generos, para poder separar las peliculas por sus estilos, mapa de de directores, para guardar las distintas peliculas de cada director y un mapa de decadas donde se separan por distintsa epocas
+
+2. Buscar por ID : Permite al usuario ingresar el código único de una película y obtener su información de manera inmediata gracias a la eficiencia de búsqueda O(1) del mapa.
+
+3. Buscar por genero : Muestra todas las películas asociadas a un género ingresado por el usuario, recorriendo la lista almacenada en el mapa de géneros.
+
+4. Buscar por director : Implementa una búsqueda similar a la de géneros, extrayendo los nombres de los directores (incluso si hay varios por película) y permitiendo filtrar por el nombre exacto.
+
+5. Buscar por decada : El usuario ingresa un año de referencia y el sistema calcula la década correspondiente para mostrar todos los estrenos de ese periodo.
+
+6. Busqueda avanzada : Filtra el catálogo solicitando dos criterios: un género y una década. El sistema busca primero en el mapa de géneros y luego descarta las películas que no pertenecen a la década solicitada.
+
+7. Gestionar Watchlist : Permite al usuario llevar un registro personal:
+Agregar: Inserta una película en una lista personalizada usando su ID.
+Eliminar: Quita una película de la lista de seguimiento.
+Mostrar: Despliega todos los títulos guardados en la Watchlist.
+
+
+EJEMPLO DE USO 
 
 
 
