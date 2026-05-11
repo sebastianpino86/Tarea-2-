@@ -1,12 +1,14 @@
 SISTEMA DE GESTION Y BUSQUEDA DE PELICULAS 
 
 
+
 DESCRIPCION
 
 
 Este sistema fue creado con la intencion de ayudar a las personas a buscar y filtrar peliculas. Los
 usuarios pueden buscar peliculas por su Id, recopilar peliculas por sus generos,
 por su directores, entre otros. Este programa esta diseñado de manera que las busquedas son sumamente rapidas, diminuyendo tanto tiempos de espera como uso de recursos. 
+
 
 
 COMO COMPILAR Y EJECUTAR 
@@ -19,7 +21,9 @@ Tener instalado Visual Studio Code, contar con la extension de C/C++ de Microsof
 Una vez descarado el programa, se debe primero compilar el codigo con el siguiente comando en el terminal : gcc tarea2.c tdas/*.c -o tarea2 -Wno-unused-result, una vez ya compilado se puede ejecutar el programa con el siguiente comando : ./tarea2. 
 
 
+
 FUNCIONALIDADES 
+
 
 Este programa cuenta con 7 funcionalidades principales : 
 
@@ -39,6 +43,7 @@ Este programa cuenta con 7 funcionalidades principales :
 Agregar: Inserta una película en una lista personalizada usando su ID.
 Eliminar: Quita una película de la lista de seguimiento.
 Mostrar: Despliega todos los títulos guardados en la Watchlist.
+
 
 
 EJEMPLO DE USO 
